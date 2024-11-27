@@ -1,0 +1,87 @@
+C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/cpu.sv {1 {vlog -work work -sv -stats=none C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/cpu.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module cpu
+
+Top level modules:
+	cpu
+
+} {} {}} C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/lab7_top.sv {1 {vlog -work work -sv -stats=none C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/lab7_top.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module lab7_top
+-- Compiling module RAM
+
+Top level modules:
+	lab7_top
+
+} {} {}} C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/datapath.sv {1 {vlog -work work -sv -stats=none C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/datapath.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module datapath
+-- Compiling module vDFFE
+
+Top level modules:
+	datapath
+
+} {} {}} C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/instruction_decoder.sv {1 {vlog -work work -sv -stats=none C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/instruction_decoder.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module instruction_decoder
+
+Top level modules:
+	instruction_decoder
+
+} {} {}} C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/lab7_autograder_check.sv {1 {vlog -work work -sv -stats=none C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/lab7_autograder_check.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module lab7_check_tb
+
+Top level modules:
+	lab7_check_tb
+
+} {} {}} C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/alu.sv {1 {vlog -work work -sv -stats=none C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/alu.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module ALU
+
+Top level modules:
+	ALU
+
+} {} {}} C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/lab7_tb.sv {1 {vlog -work work -sv -stats=none C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/lab7_tb.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module lab7_my_tb
+
+Top level modules:
+	lab7_my_tb
+
+} {} {}} C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/controller.sv {1 {vlog -work work -sv -stats=none C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/controller.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module controller
+
+Top level modules:
+	controller
+
+} {} {}} C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/datapath_tb.sv {1 {vlog -work work -sv -stats=none C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/datapath_tb.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module datapath_tb
+
+Top level modules:
+	datapath_tb
+
+} {} {}} C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/shifter.sv {1 {vlog -work work -sv -stats=none C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/shifter.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module shifter
+
+Top level modules:
+	shifter
+
+} {} {}} C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/cpu_tb.sv {1 {vlog -work work -sv -stats=none C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/cpu_tb.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module cpu_tb
+
+Top level modules:
+	cpu_tb
+
+} {} {}} C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/regfile.sv {1 {vlog -work work -sv -stats=none C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/regfile.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module regfile
+
+Top level modules:
+	regfile
+
+} {} {}}

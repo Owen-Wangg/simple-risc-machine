@@ -1,0 +1,349 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/intelFPGA/18.1
+vALU
+Z0 DXx6 sv_std 3 std 0 22 AD7iAPLo6nTIKk<N0eo=D3
+Z1 !s110 1732688194
+!i10b 1
+!s100 Li;gC6eFlIilU<FnonJ:K0
+IB3CDcmO<SI^[1R[EheEhM2
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+!s105 alu_sv_unit
+S1
+Z3 dC:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg
+w1731817901
+8C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/alu.sv
+FC:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/alu.sv
+L0 1
+Z4 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z5 !s108 1732688194.000000
+!s107 C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/alu.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/alu.sv|
+!i113 1
+Z6 o-work work -sv
+Z7 tCvgOpt 0
+n@a@l@u
+vcontroller
+R0
+R1
+!i10b 1
+!s100 T13I3<:2SBEhVBGON;<DV3
+IFUAW@eRS2Q7=KTch1OD200
+R2
+!s105 controller_sv_unit
+S1
+R3
+w1732425461
+8C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/controller.sv
+FC:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/controller.sv
+L0 5
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/controller.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/controller.sv|
+!i113 1
+R6
+R7
+vcpu
+R0
+R1
+!i10b 1
+!s100 R7LBoFKebdc;RJJjIFC3g1
+IK6MQM1m?Do3@35a:l_moD0
+R2
+!s105 cpu_sv_unit
+S1
+R3
+w1732355861
+8C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/cpu.sv
+FC:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/cpu.sv
+L0 1
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/cpu.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/cpu.sv|
+!i113 1
+R6
+R7
+vcpu_tb
+R0
+R1
+!i10b 1
+!s100 ;U@=12PIZ;<JRcGnlm9TS3
+I=[bM<>GV5IQ2Cc]FjWfFj2
+R2
+!s105 cpu_tb_sv_unit
+S1
+R3
+w1732685911
+8C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/cpu_tb.sv
+FC:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/cpu_tb.sv
+L0 1
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/cpu_tb.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/cpu_tb.sv|
+!i113 1
+R6
+R7
+vdatapath
+R0
+R1
+!i10b 1
+!s100 `]b7WOIkcNaOb=`WK4M4:2
+IhAYk52]gR_fGb9Nzk@mgJ3
+R2
+Z8 !s105 datapath_sv_unit
+S1
+R3
+Z9 w1732351694
+Z10 8C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/datapath.sv
+Z11 FC:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/datapath.sv
+L0 1
+R4
+r1
+!s85 0
+31
+R5
+Z12 !s107 C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/datapath.sv|
+Z13 !s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/datapath.sv|
+!i113 1
+R6
+R7
+vdatapath_tb
+R0
+R1
+!i10b 1
+!s100 X?^llNWd1<e1>ehRB2<W33
+IT@72lLA=]7>XkC6QA5Xnn2
+R2
+!s105 datapath_tb_sv_unit
+S1
+R3
+w1732684394
+8C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/datapath_tb.sv
+FC:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/datapath_tb.sv
+L0 1
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/datapath_tb.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/datapath_tb.sv|
+!i113 1
+R6
+R7
+vinstruction_decoder
+R0
+R1
+!i10b 1
+!s100 _aEhd[1?Bg_6mL43X@l6U2
+IzVn=agXJ<A^DIF4UTQ1h52
+R2
+!s105 instruction_decoder_sv_unit
+S1
+R3
+w1731735672
+8C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/instruction_decoder.sv
+FC:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/instruction_decoder.sv
+L0 1
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/instruction_decoder.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/instruction_decoder.sv|
+!i113 1
+R6
+R7
+vlab7_check_tb
+R0
+R1
+!i10b 1
+!s100 QjF=RCgfHNA?^EOKU624k0
+I48cX[XB;U8;2aX;RhUf1N0
+R2
+!s105 lab7_autograder_check_sv_unit
+S1
+R3
+w1732388081
+8C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/lab7_autograder_check.sv
+FC:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/lab7_autograder_check.sv
+L0 7
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/lab7_autograder_check.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/lab7_autograder_check.sv|
+!i113 1
+R6
+R7
+vlab7_my_tb
+R0
+R1
+!i10b 1
+!s100 l9zja0cESoA2:M0oL9JkC0
+IPjmn:On>5j=`XS>kQXaFK3
+R2
+!s105 lab7_tb_sv_unit
+S1
+R3
+w1732688005
+8C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/lab7_tb.sv
+FC:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/lab7_tb.sv
+L0 1
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/lab7_tb.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/lab7_tb.sv|
+!i113 1
+R6
+R7
+vlab7_top
+R0
+R1
+!i10b 1
+!s100 ]6djnPTPK;KSXbI60a3iM3
+I_=H^i;7QYLMC_L=m6z2ca0
+R2
+Z14 !s105 lab7_top_sv_unit
+S1
+R3
+Z15 w1732594042
+Z16 8C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/lab7_top.sv
+Z17 FC:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/lab7_top.sv
+L0 5
+R4
+r1
+!s85 0
+31
+R5
+Z18 !s107 C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/lab7_top.sv|
+Z19 !s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/lab7_top.sv|
+!i113 1
+R6
+R7
+vRAM
+R0
+R1
+!i10b 1
+!s100 KQ5>d`aCWC8YnKkKWJ=Z=0
+IBOoBzb3]bC5FNH00gKzJS0
+R2
+R14
+S1
+R3
+R15
+R16
+R17
+L0 85
+R4
+r1
+!s85 0
+31
+R5
+R18
+R19
+!i113 1
+R6
+R7
+n@r@a@m
+vregfile
+R0
+R1
+!i10b 1
+!s100 Q3MQZJb:1^5jB_9hUZL423
+I84?`UX1bLQSgm=aNNXBV?3
+R2
+!s105 regfile_sv_unit
+S1
+R3
+w1731735568
+8C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/regfile.sv
+FC:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/regfile.sv
+L0 1
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/regfile.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/regfile.sv|
+!i113 1
+R6
+R7
+vshifter
+R0
+R1
+!i10b 1
+!s100 mY2akOcCS[e40gX6Y1ceh3
+IRVnBko@PcLV@GfS>4la2i3
+R2
+!s105 shifter_sv_unit
+S1
+R3
+w1730697725
+8C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/shifter.sv
+FC:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/shifter.sv
+L0 1
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/shifter.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/shifter.sv|
+!i113 1
+R6
+R7
+vvDFFE
+R0
+R1
+!i10b 1
+!s100 MXGjcU<]3Ej0``bPold[a3
+I]Q[oAgHY[85K;K?0:mO0=2
+R2
+R8
+S1
+R3
+R9
+R10
+R11
+L0 79
+R4
+r1
+!s85 0
+31
+R5
+R12
+R13
+!i113 1
+R6
+R7
+nv@d@f@f@e
