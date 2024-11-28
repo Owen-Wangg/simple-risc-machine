@@ -1,5 +1,5 @@
 Flow report for lab7_top
-Tue Nov 26 22:26:43 2024
+Wed Nov 27 17:51:25 2024
 Quartus Prime Version 18.1.0 Build 625 09/12/2018 SJ Lite Edition
 
 
@@ -40,7 +40,7 @@ refer to the applicable agreement for further details.
 +-------------------------------------------------------------------------------+
 ; Flow Summary                                                                  ;
 +---------------------------------+---------------------------------------------+
-; Flow Status                     ; Successful - Tue Nov 26 22:26:35 2024       ;
+; Flow Status                     ; Successful - Wed Nov 27 17:51:17 2024       ;
 ; Quartus Prime Version           ; 18.1.0 Build 625 09/12/2018 SJ Lite Edition ;
 ; Revision Name                   ; lab7_top                                    ;
 ; Top-level Entity Name           ; lab7_top                                    ;
@@ -67,7 +67,7 @@ refer to the applicable agreement for further details.
 +-------------------+---------------------+
 ; Option            ; Setting             ;
 +-------------------+---------------------+
-; Start date & time ; 11/26/2024 22:25:04 ;
+; Start date & time ; 11/27/2024 17:50:05 ;
 ; Main task         ; Compilation         ;
 ; Revision Name     ; lab7_top            ;
 +-------------------+---------------------+
@@ -78,7 +78,7 @@ refer to the applicable agreement for further details.
 +-------------------------------------+----------------------------------------+---------------+-------------+------------+
 ; Assignment Name                     ; Value                                  ; Default Value ; Entity Name ; Section Id ;
 +-------------------------------------+----------------------------------------+---------------+-------------+------------+
-; COMPILER_SIGNATURE_ID               ; 91762049434.173268870405964            ; --            ; --          ; --         ;
+; COMPILER_SIGNATURE_ID               ; 91762049434.173275860521944            ; --            ; --          ; --         ;
 ; MAX_CORE_JUNCTION_TEMP              ; 85                                     ; --            ; --          ; --         ;
 ; MIN_CORE_JUNCTION_TEMP              ; 0                                      ; --            ; --          ; --         ;
 ; PARTITION_COLOR                     ; -- (Not supported for targeted family) ; --            ; --          ; Top        ;
@@ -93,11 +93,11 @@ refer to the applicable agreement for further details.
 +----------------------+--------------+-------------------------+---------------------+------------------------------------+
 ; Module Name          ; Elapsed Time ; Average Processors Used ; Peak Virtual Memory ; Total CPU Time (on all processors) ;
 +----------------------+--------------+-------------------------+---------------------+------------------------------------+
-; Analysis & Synthesis ; 00:00:32     ; 1.0                     ; 4854 MB             ; 00:00:08                           ;
-; Fitter               ; 00:00:45     ; 1.0                     ; 6662 MB             ; 00:00:39                           ;
-; Assembler            ; 00:00:13     ; 1.0                     ; 4832 MB             ; 00:00:04                           ;
-; Timing Analyzer      ; 00:00:07     ; 1.2                     ; 5169 MB             ; 00:00:05                           ;
-; Total                ; 00:01:37     ; --                      ; --                  ; 00:00:56                           ;
+; Analysis & Synthesis ; 00:00:12     ; 1.0                     ; 4845 MB             ; 00:00:06                           ;
+; Fitter               ; 00:00:47     ; 1.0                     ; 6666 MB             ; 00:00:39                           ;
+; Assembler            ; 00:00:10     ; 1.0                     ; 4835 MB             ; 00:00:04                           ;
+; Timing Analyzer      ; 00:00:07     ; 1.2                     ; 5167 MB             ; 00:00:04                           ;
+; Total                ; 00:01:16     ; --                      ; --                  ; 00:00:53                           ;
 +----------------------+--------------+-------------------------+---------------------+------------------------------------+
 
 

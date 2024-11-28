@@ -10,7 +10,7 @@ cModel Technology
 dC:/intelFPGA/18.1
 vALU
 Z0 DXx6 sv_std 3 std 0 22 AD7iAPLo6nTIKk<N0eo=D3
-Z1 !s110 1732688194
+Z1 !s110 1732758485
 !i10b 1
 !s100 Li;gC6eFlIilU<FnonJ:K0
 IB3CDcmO<SI^[1R[EheEhM2
@@ -26,7 +26,7 @@ Z4 OV;L;10.5b;63
 r1
 !s85 0
 31
-Z5 !s108 1732688194.000000
+Z5 !s108 1732758485.000000
 !s107 C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/alu.sv|
 !s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/alu.sv|
 !i113 1
@@ -179,7 +179,7 @@ R6
 R7
 vlab7_check_tb
 R0
-R1
+Z14 !s110 1732758486
 !i10b 1
 !s100 QjF=RCgfHNA?^EOKU624k0
 I48cX[XB;U8;2aX;RhUf1N0
@@ -203,7 +203,7 @@ R6
 R7
 vlab7_my_tb
 R0
-R1
+R14
 !i10b 1
 !s100 l9zja0cESoA2:M0oL9JkC0
 IPjmn:On>5j=`XS>kQXaFK3
@@ -219,7 +219,7 @@ R4
 r1
 !s85 0
 31
-R5
+!s108 1732758486.000000
 !s107 C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/lab7_tb.sv|
 !s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/lab7_tb.sv|
 !i113 1
@@ -232,20 +232,20 @@ R1
 !s100 ]6djnPTPK;KSXbI60a3iM3
 I_=H^i;7QYLMC_L=m6z2ca0
 R2
-Z14 !s105 lab7_top_sv_unit
+Z15 !s105 lab7_top_sv_unit
 S1
 R3
-Z15 w1732594042
-Z16 8C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/lab7_top.sv
-Z17 FC:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/lab7_top.sv
+Z16 w1732594042
+Z17 8C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/lab7_top.sv
+Z18 FC:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/lab7_top.sv
 L0 5
 R4
 r1
 !s85 0
 31
 R5
-Z18 !s107 C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/lab7_top.sv|
-Z19 !s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/lab7_top.sv|
+Z19 !s107 C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/lab7_top.sv|
+Z20 !s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/owenw/github-classroom/ubc-cpen211/lab-7-l1a-Owen-Wangg/lab7_top.sv|
 !i113 1
 R6
 R7
@@ -256,20 +256,20 @@ R1
 !s100 KQ5>d`aCWC8YnKkKWJ=Z=0
 IBOoBzb3]bC5FNH00gKzJS0
 R2
-R14
+R15
 S1
 R3
-R15
 R16
 R17
+R18
 L0 85
 R4
 r1
 !s85 0
 31
 R5
-R18
 R19
+R20
 !i113 1
 R6
 R7
