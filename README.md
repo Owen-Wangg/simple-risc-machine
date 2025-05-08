@@ -1,10 +1,3 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/ExJ_gKHA)
-[![Open in Visual Studio Code](https://classroom.github.com/assets/open-in-vscode-2e0aaae1b6195c2367325f4f02e2d04e9abb55f0b24a779b69b11b9e10269abc.svg)](https://classroom.github.com/online_ide?assignment_repo_id=17272934&assignment_repo_type=AssignmentRepo)
-# starter-lab-7
-
-See the Lab 7 handout on Piazza for details of what you need to do and what files
-need to be included.  
-
 The directory "assembler" includes source code for 'sas', a program you can use
 to automatically convert assembly code into programs to load into memory.  See
 further details in assembler/README.txt.  To build 'sas' from the provided source
@@ -57,4 +50,19 @@ all synthesizable code files.
  used to program your DE1-SoC.  Your TAs may ask you to use the .sof generated when the 
 autograder synthesizes your design, if we have it available in time. However, include
 the one you generated as a backup to speed up the marking process during your demo.  
+<br>
+<br>
 
+<p align="center">
+  <img src="images/figure.png" alt="Figure 1" width="1000"/>
+  <br>
+  <strong>Figure 1:</strong> Multicycle RISC CPU architecture with datapath and control.
+</p>
+
+<br>
+
+<p align="center">
+  <img src="images/table.png" alt="Figure 1" width="1000"/>
+  <br>
+  <strong>Figure 2:</strong> Data Processing and Data Movement Instructions.
+</p>
